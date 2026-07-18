@@ -1,0 +1,16 @@
+{
+  "name": "dnsbatch-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Batch DNS resolver that writes CSV or JSONL records for A and CNAME lookups.",
+  "author": "icatin",
+  "license": "MIT",
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/dns.ts && node --experimental-strip-types --check src/csv.ts && node --experimental-strip-types --check src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
